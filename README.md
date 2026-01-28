@@ -3,5 +3,5 @@
 # `.deb` ファイルのインストール
 
 ```
-sudo apt install ./<ファイル名>.deb
+sudo apt install ./<filename>.deb
 ```
