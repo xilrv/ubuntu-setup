@@ -8,6 +8,18 @@ sudo apt-get install git
 
 [OFFICIAL SITE : https://git-scm.com/install/linux](https://git-scm.com/install/linux)
 
+# Install `GitHub Desktop`
+
+1. Check CPU architecture information :
+
+```
+lscpu
+```
+
+2. Find the `.deb` file that matches your CPU in the release notes and install :
+
+[How to `.deb` file](#install_deb)
+
 # Install `Visual Studio Code`
 
 1. Run the following script to install the signing key :
@@ -39,6 +51,8 @@ sudo apt install code # or code-insiders
 ```
 
 [OFFICIAL SITE : https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions)
+
+<a id="install_deb”></a>
 
 # Install `.deb` file
 
