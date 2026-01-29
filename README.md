@@ -20,6 +20,8 @@ lscpu
 
 [How to `.deb` file](#install-deb)
 
+[GitHub Desktop - The Linux Fork : https://github.com/shiftkey/desktop](https://github.com/shiftkey/desktop)
+
 # Install `Visual Studio Code`
 
 1. Run the following script to install the signing key :
