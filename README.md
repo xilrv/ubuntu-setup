@@ -2,10 +2,27 @@
 
 ## index
 
+- [Do `update` & `upgrade`](update-upgrade)
 - [Install `Git`](#install-git)
 - [Install `GitHub Desktop`](#install-githubdesktop)
 - [Install `Visual Studio Code`](#install-vscode)
 - [Install `.deb` file](#install-deb)
+
+<a id="update-upgrade"></a>
+
+# Do `update` & `upgrade`
+
+1. Update lists :
+
+```
+sudo apt update
+```
+
+2. Upgrade packages :
+
+```
+sudo apt upgrade
+```
 
 <a id="install-git"></a>
 
