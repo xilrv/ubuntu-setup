@@ -8,6 +8,38 @@ sudo apt-get install git
 
 [OFFICIAL SITE : https://git-scm.com/install/linux](https://git-scm.com/install/linux)
 
+# Install `Visual Studio Code`
+
+1. Run the following script to install the signing key :
+
+```
+sudo apt-get install wget gpg &&
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg &&
+sudo install -D -o root -g root -m 644 microsoft.gpg /usr/share/keyrings/microsoft.gpg &&
+rm -f microsoft.gpg
+```
+
+2. Create a `/etc/apt/sources.list.d/vscode.sources` file with the following contents to add a reference to the upstream package repository :
+
+```
+Types: deb
+URIs: https://packages.microsoft.com/repos/code
+Suites: stable
+Components: main
+Architectures: amd64,arm64,armhf
+Signed-By: /usr/share/keyrings/microsoft.gpg
+```
+
+3. Lastly, update the package cache and install the package :
+
+```
+sudo apt install apt-transport-https &&
+sudo apt update &&
+sudo apt install code # or code-insiders
+```
+
+[OFFICIAL SITE : https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions)
+
 # Install `.deb` file
 
 ```
