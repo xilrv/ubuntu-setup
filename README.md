@@ -18,7 +18,7 @@ lscpu
 
 2. Find the `.deb` file that matches your CPU in the release notes and install :
 
-[How to `.deb` file](install_deb)
+[How to `.deb` file](#install-deb)
 
 # Install `Visual Studio Code`
 
@@ -52,7 +52,7 @@ sudo apt install code # or code-insiders
 
 [OFFICIAL SITE : https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions)
 
-<a id="install_deb”></a>
+<a id="install-deb”></a>
 
 # Install `.deb` file
 
