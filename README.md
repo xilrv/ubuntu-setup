@@ -18,7 +18,7 @@ lscpu
 
 2. Find the `.deb` file that matches your CPU in the release notes and install :
 
-[How to .deb file](#install-deb)
+[How to install `.deb` file](#install-deb)
 
 [GitHub Desktop - The Linux Fork : https://github.com/shiftkey/desktop](https://github.com/shiftkey/desktop)
 
@@ -54,7 +54,7 @@ sudo apt install code # or code-insiders
 
 [OFFICIAL SITE : https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions)
 
-<a id="install-deb”></a>
+<a id="install-deb"></a>
 
 # Install `.deb` file
 
