@@ -18,7 +18,7 @@ lscpu
 
 2. Find the `.deb` file that matches your CPU in the release notes and install :
 
-[How to `.deb` file](#install_deb)
+[How to `.deb` file](install_deb)
 
 # Install `Visual Studio Code`
 
