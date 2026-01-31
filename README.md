@@ -2,7 +2,7 @@
 
 ## index
 
-- [Do `update` & `upgrade`](update-upgrade)
+- [Do `update` & `upgrade`](#update-upgrade)
 - [Install `Git`](#install-git)
 - [Install `GitHub Desktop`](#install-githubdesktop)
 - [Install `Visual Studio Code`](#install-vscode)
