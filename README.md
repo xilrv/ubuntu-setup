@@ -6,6 +6,7 @@
 - [Install `Git`](#install-git)
 - [Install `GitHub Desktop`](#install-githubdesktop)
 - [Install `Visual Studio Code`](#install-vscode)
+- [Install `Thunderbird`](#install-thunderbird)
 - [Install `.deb` file](#install-deb)
 
 <a id="update-upgrade"></a>
@@ -83,6 +84,18 @@ sudo apt install code # or code-insiders
 ```
 
 [OFFICIAL SITE : https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions)
+
+<a id="install-thunderbird"></a>
+
+# Install `Thunderbird`
+
+```
+sudo apt-get install thunderbird-l10n-<language_code>
+```
+
+For example, for French, use `sudo apt-get install thunderbird-l10n-fr`.:
+
+[OFFICIAL SITE : https://support.mozilla.org/ja/kb/installing-thunderbird-linux](https://support.mozilla.org/ja/kb/installing-thunderbird-linux)
 
 <a id="install-deb"></a>
 
