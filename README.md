@@ -7,6 +7,7 @@
 - [Install `GitHub Desktop`](#install-githubdesktop)
 - [Install `Visual Studio Code`](#install-vscode)
 - [Install `Thunderbird`](#install-thunderbird)
+- [Install `Discord`](#install-discord)
 - [Install `.deb` file](#install-deb)
 
 <a id="update-upgrade"></a>
@@ -96,6 +97,18 @@ sudo apt-get install thunderbird-l10n-<language_code>
 For example, for French, use `sudo apt-get install thunderbird-l10n-fr`.:
 
 [OFFICIAL SITE : https://support.mozilla.org/ja/kb/installing-thunderbird-linux](https://support.mozilla.org/ja/kb/installing-thunderbird-linux)
+
+<a id="install-discord"></a>
+
+# Install `Discord`
+
+1. Download the `.deb` file from the official site and install it using the following command :
+
+```
+sudo apt-get install ./Discord.deb
+```
+
+[OFFICIAL SITE : https://discord.com/download](https://discord.com/download)
 
 <a id="install-deb"></a>
 
